@@ -1,0 +1,9 @@
+datasets
+pandas
+numpy
+pyarrow
+duckdb
+lightgbm
+scikit-learn
+matplotlib
+jupyter
