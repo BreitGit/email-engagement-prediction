@@ -64,20 +64,20 @@ The chronological split assumes increasing campaign identifiers reflect the actu
 
 The model is a **LightGBM binary classifier**, selected for its scalability and ability to capture nonlinear relationships in large tabular datasets.
 
-The optimal classification threshold, selected on the validation set by maximizing F1 score, was **0.2543**.
+The optimal classification threshold, selected on the validation set by maximizing F1 score, was **0.2613**.
 
 ## Model Performance
 
 | Metric | Test result |
 | --- | ---: |
-| ROC-AUC | 0.9044 |
+| ROC-AUC | 0.9036 |
 | Average Precision | 0.5264 |
-| Log Loss | 0.1495 |
+| Log Loss | 0.1497 |
 | Brier Score | 0.0381 |
-| Precision | 0.4605 |
-| Recall | 0.6189 |
-| F1 Score | 0.5281 |
-| Accuracy | 0.9358 |
+| Precision | 0.4623 |
+| Recall | 0.6160 |
+| F1 Score | 0.5282 |
+| Accuracy | 0.9361 |
 | Baseline open rate | 0.0580 |
 
 The model achieves an Average Precision approximately **9.1 times** the random-ranking baseline implied by the test open rate, demonstrating strong discriminatory power despite the imbalanced target.
